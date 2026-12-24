@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+*.npz
+*.pcap
+*.log
+.DS_Store
